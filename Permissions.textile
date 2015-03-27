@@ -1,5 +1,6 @@
 <pre><code>By default, Jobs should grant the appropriate permissions to users out of the box.
 
+You may also give permission for player like jobs.max.3, so they could take 3 jobs even if in GenetalConfig max jobs set to 2.
 You may also disable jobs in specific worlds with jobs.world.worldname: false, or disallow certain jobs with jobs.join.jobname: false
 
   jobs.*:
@@ -22,11 +23,15 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
       jobs.command.browse: true
       jobs.command.stats: true
       jobs.command.admin.stats: true
+      jobs.command.admin.archive: true
+      jobs.command.archive: true
       jobs.command.join: true
       jobs.command.leave: true
+      jobs.command.leaveall: true
       jobs.command.info: true
       jobs.command.playerinfo: true
       jobs.command.fire: true
+      jobs.command.fireall: true
       jobs.command.employ: true
       jobs.command.promote: true
       jobs.command.demote: true
@@ -34,11 +39,23 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
       jobs.command.removexp: true
       jobs.command.transfer: true
       jobs.command.reload: true
+      jobs.command.help: true
+      jobs.command.top: true
+      jobs.command.toggle: true
   jobs.command.browse:
     description: Grants access to the browse command
     default: true
+  jobs.command.top:
+    description: Grants access to the top command
+    default: true
   jobs.command.stats:
     description: Grants access to the stats command
+    default: true
+  jobs.command.archive:
+    description: Grants access to the archive command
+    default: true
+  jobs.command.admin.archive:
+    description: Grants access to the archive command on other players
     default: true
   jobs.command.admin.stats:
     description: Grants access to the stats command on other players
@@ -49,6 +66,9 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
   jobs.command.leave:
     description: Grants access to the leave command
     default: true
+  jobs.command.leaveall:
+    description: Grants access to the leaveall command
+    default: true
   jobs.command.info:
     description: Grants access to the info command
     default: true
@@ -57,6 +77,9 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
     default: op
   jobs.command.fire:
     description: Grants access to the fire command
+    default: op
+  jobs.command.fireall:
+    description: Grants access to the fireall command
     default: op
   jobs.command.employ:
     description: Grants access to the employ command
@@ -79,6 +102,15 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
   jobs.command.reload:
     description: Grants access to the reload command
     default: op
+  jobs.command.boost:
+    description: Grants access to the boost command
+    default: op
+  jobs.command.help:
+    description: Grants access to the help command
+    default: true
+  jobs.command.toggle:
+    description: Grants access to the toggle command
+    default: true
 
 
 Custom Permissions
