@@ -3,6 +3,7 @@
 You may also give permission for player like jobs.max.3, so they could take 3 jobs even if in GenetalConfig max jobs set to 2.
 You may also disable jobs in specific worlds with jobs.world.worldname: false, or disallow certain jobs with jobs.join.jobname: false
 
+permissions:
   jobs.*:
     description: Grants access to all Jobs commands
     children:
@@ -42,6 +43,9 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
       jobs.command.help: true
       jobs.command.top: true
       jobs.command.toggle: true
+      jobs.command.limit: true
+      jobs.command.give: true
+      jobs.command.signs: true
   jobs.command.browse:
     description: Grants access to the browse command
     default: true
@@ -102,6 +106,9 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
   jobs.command.reload:
     description: Grants access to the reload command
     default: op
+  jobs.command.give:
+    description: Grants access to the give command
+    default: op
   jobs.command.boost:
     description: Grants access to the boost command
     default: op
@@ -111,7 +118,9 @@ You may also disable jobs in specific worlds with jobs.world.worldname: false, o
   jobs.command.toggle:
     description: Grants access to the toggle command
     default: true
-
+  jobs.command.limit:
+    description: Grants access to the limit command
+    default: true
 
 Custom Permissions
 
