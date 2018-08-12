@@ -6,4 +6,4 @@ Spigot:
 https://www.spigotmc.org/resources/jobs-reborn.4216/
 
 Bukkit:
-https://dev.bukkit.org/projects/jobs-reborn?gameCategorySlug=bukkit-plugins&projectID=89689
+https://dev.bukkit.org/projects/jobs-reborn
