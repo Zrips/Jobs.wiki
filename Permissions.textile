@@ -8,6 +8,8 @@ permissions:
     description: Grants access to all Jobs commands
     children:
       jobs.admin: true
+  jobs.autojoin.*:
+    default: false
   jobs.admin:
     description: Grants permissions as an admin
     default: false
@@ -21,6 +23,7 @@ permissions:
     description: Grants player access to all commands
     default: false
     children:
+      jobs.command.archive: true
       jobs.command.browse: true
       jobs.command.stats: true
       jobs.command.admin.stats: true
@@ -34,7 +37,9 @@ permissions:
       jobs.command.fire: true
       jobs.command.fireall: true
       jobs.command.employ: true
+      jobs.command.edititembonus: true
       jobs.command.promote: true
+      jobs.command.points: true
       jobs.command.demote: true
       jobs.command.grantxp: true
       jobs.command.removexp: true
@@ -42,15 +47,26 @@ permissions:
       jobs.command.reload: true
       jobs.command.help: true
       jobs.command.top: true
+      jobs.command.gtop: true
       jobs.command.toggle: true
       jobs.command.limit: true
       jobs.command.give: true
       jobs.command.signs: true
+      jobs.command.stats: true
+      jobs.command.fixnames: true
+      jobs.command.signupdate: true
+      jobs.command.moneyboost: true
+      jobs.command.expboost: true
+      jobs.command.iteminfo: true
+      jobs.command.blockinfo: true
   jobs.command.browse:
     description: Grants access to the browse command
     default: true
   jobs.command.top:
     description: Grants access to the top command
+    default: true
+  jobs.command.gtop:
+    description: Grants access to the gtop command
     default: true
   jobs.command.stats:
     description: Grants access to the stats command
@@ -106,11 +122,17 @@ permissions:
   jobs.command.reload:
     description: Grants access to the reload command
     default: op
+  jobs.command.signupdate:
+    description: Grants access to the reload command
+    default: op
   jobs.command.give:
     description: Grants access to the give command
     default: op
-  jobs.command.boost:
-    description: Grants access to the boost command
+  jobs.command.expboost:
+    description: Grants access to the expboost command
+    default: op
+  jobs.command.moneyboost:
+    description: Grants access to the moneyboost command
     default: op
   jobs.command.help:
     description: Grants access to the help command
@@ -121,7 +143,50 @@ permissions:
   jobs.command.limit:
     description: Grants access to the limit command
     default: true
+  jobs.command.fixnames:
+    description: Grants access to the fixnames command
+    default: true
+  jobs.command.log:
+    description: Grants access to the log command
+    default: true
+  jobs.command.shop:
+    description: Grants access to the shop command
+    default: true
+  jobs.command.log.others:
+    description: Grants access to the log command
+    default: op
+  jobs.command.glog:
+    description: Grants access to the glog command
+    default: op
+  jobs.command.bonus:
+    description: Grants access to the bonus command
+    default: true
+  jobs.command.points:
+    description: Grants access to the points command
+    default: true
+  jobs.command.blockinfo:
+    description: Grants access to the blockinfo command
+    default: true
+  jobs.command.iteminfo:
+    description: Grants access to the iteminfo command
+    default: true
+  jobs.command.exp:
+    description: Grants access to the exp command
+    default: op
+  jobs.command.quests:
+    description: Grants access to the quests command
+    default: true
+  jobs.command.clearownership:
+    description: Grants access to the clearownership command
+    default: true
+  jobs.command.itembonus:
+    description: Grants access to the itembonus command
+    default: true
+  jobs.command.edititembonus:
+    description: Grants access to the edititembonus command
+    default: op</code></pre>
 
+<pre><code>
 Custom Permissions
 
 Jobs can grant permissions to players like any SuperPerms compatible plugin (PermissionsBukkit, PEX, bPermissions, etc). You can customize each job to grant specific permissions to players when they join a particular job in the "permissions:" section of a job.
@@ -146,9 +211,9 @@ Jobs:
       myplugin.myrevokedpermission:
         value: false
         level: 0
-    ...
+    ...</code></pre>
 
-
+<pre><code>
 PermissionsEx
 
 PEX IS UNSUPPORTED. USE AT YOUR OWN RISK. THIS IS INFORMATIONAL ONLY
