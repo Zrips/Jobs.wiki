@@ -13,7 +13,7 @@ Language | Author | Updated
 [cz](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_cz.yml) | | NorthMania
 [de](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_de.yml) | | [Sprungente](https://github.com/Sprungente), [Andre601](https://github.com/Andre601)
 [es](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_es.yml) | | C4BR3R4
-[et](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_et.yml) | [Prunt](https://github.com/Prunt) |
+[et](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_et.yml) | [Prunt](https://github.com/Prunt) | [Madis0](https://github.com/Madis0)
 [fr](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_fr.yml) | | [Taehyuun](https://github.com/Taehyuun)
 [hu](https://github.com/Zrips/Jobs/commits/master/src/main/resources/locale/messages_hu.yml) | [montlikadani](https://github.com/montlikadani) | [montlikadani](https://github.com/montlikadani)
 [ja](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_ja.yml) | [peccator085](https://github.com/peccator085) | [peccator085](https://github.com/peccator085)
