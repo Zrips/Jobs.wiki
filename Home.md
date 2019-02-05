@@ -3,7 +3,7 @@ Welcome to the JobsReborn wiki! Here you can find the most important information
 
 :rocket: The latest downloads can be found on [SpigotMC](https://www.spigotmc.org/resources/4216/) or [Bukkit](https://dev.bukkit.org/projects/jobs-reborn).
 
-DEV. & latest versions can be found on [GitHub Releases](https://github.com/Zrips/Jobs/releases), We do not always release a dev. version.
+Dev versions can be found on [GitHub Releases](https://github.com/Zrips/Jobs/releases), We do not always release a dev. version.
 
 ## Support
 The source code is free, so it can help us improve and fix the errors.
