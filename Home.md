@@ -1,6 +1,8 @@
 # JobsReborn Wiki
 Welcome to the JobsReborn wiki! Here you can find the most important information about the plugin.
 
+For more and improved plugin information, visit [zrips.net](zrips.net/jobs).
+
 :rocket: The latest downloads can be found on [SpigotMC](https://www.spigotmc.org/resources/4216/) or [Bukkit](https://dev.bukkit.org/projects/jobs-reborn).
 
 Dev versions can be found on [GitHub Releases](https://github.com/Zrips/Jobs/releases), We do not always release a dev. version.
