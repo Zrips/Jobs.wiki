@@ -42,6 +42,8 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_total_points%** - Returns total points amount
 
+**%jobsr_user_archived_jobs%** - Displays users archived jobs amount
+
 **%jobsr_maxjobs%** - Returns max jobs player can join. If player object is not accessible then max jobs count will be returned as defined in config file. 
 
 **%jobsr_limit_(money/exp/points)%** - Returns players limit for particular economy type
