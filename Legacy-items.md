@@ -19,6 +19,7 @@ This means that the legacy is designed for the older versions, so if we enter an
 - legacy_diode_block_on
 - legacy_redstone_comparator_off
 - legacy_redstone_comparator_on
+- legacy_redstone_lamp_on
 - legacy_wooden_door_block
 - legacy_spruce_door
 - legacy_birch_door
