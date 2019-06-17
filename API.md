@@ -6,7 +6,7 @@
 - [JobsLeaveEvent](https://github.com/Zrips/Jobs/wiki/API#JobsLeaveEvent) (cancellable)
 - [JobsLevelUpEvent](https://github.com/Zrips/Jobs/wiki/API#JobsLevelUpEvent) (cancellable)
 - [JobsPaymentEvent](https://github.com/Zrips/Jobs/wiki/API#JobsPaymentEvent) (cancellable)
-- (Not available) [JobsPrePaymentEvent](https://github.com/Zrips/Jobs/wiki/API#JobsPrePaymentEvent) (cancellable)
+- [JobsPrePaymentEvent](https://github.com/Zrips/Jobs/wiki/API#JobsPrePaymentEvent) (cancellable)
 - [JobsScheduleStartEvent](https://github.com/Zrips/Jobs/wiki/API#JobsScheduleStartEvent) (cancellable)
 - [JobsScheduleStopEvent](https://github.com/Zrips/Jobs/wiki/API#JobsScheduleStopEvent) (cancellable)
 
