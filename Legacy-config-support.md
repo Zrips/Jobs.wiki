@@ -22,8 +22,9 @@ Related Issues: [#459](https://github.com/Zrips/Jobs/issues/459), [#348](https:/
 
 **What to do?**
 
-1. First, make sure you use the **full name of the materials**, **not** the ID.
-2. The following is not feasible, that when Minecraft release new materials/entities etc. in a new version, unfortunately it does not have an official **Internal ID** released. This is because we use a custom enum system to support fallback versions and we need official Internal ID to work that item.
-3. Try to remove the Translatable_Words file (with your language) and let it re-generate. ([#367-comment](https://github.com/Zrips/Jobs/issues/367#issuecomment-495986511))
+1. First, make sure that you using the latest version of JobsReborn.
+2. Make sure you use the **full name of the materials**, **not** the ID.
+3. The following is not feasible, that when Minecraft release new materials/entities etc. in a new version, unfortunately it does not have an official **Internal ID** released. This is because we use a custom enum system to support fallback versions and we need official Internal ID to work that item.
+4. Try to remove the Translatable_Words file (with your language) and let it re-generate. ([#367-comment](https://github.com/Zrips/Jobs/issues/367#issuecomment-495986511))
 
 _More later_
