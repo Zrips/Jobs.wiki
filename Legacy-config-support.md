@@ -4,8 +4,9 @@ Don't worry, you will find the files that you are using and download or just cop
 
 We've created this because we get a lot of feedback that is easy to fix, only the user needs to rewrite/delete the materials/entites..., but they don't even know it.
 
-**Here are the files:**
 <hr>
+
+**Here are the files:**
 
 **For 1.13+:**
 - No need to download because all items/entities are work.
