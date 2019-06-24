@@ -14,3 +14,14 @@ We've created this because we get a lot of feedback that is easy to fix, only th
 **For 1.12 and under:** [jobConfig (1.12 and under)](https://www.dropbox.com/sh/71w1nyc49gkjzxt/AADtinEWQuvdFsUMEUfAMB0Ra?dl=0)
 
 **For 1.8:** [jobConfig (1.8)](https://www.dropbox.com/sh/scxzms2n7madqgs/AAD8-i1rtTOR-_wxlp3XJ52va?dl=0)
+
+### What should I do when repeat the names of materials/entities and other elements in the GUI or chat?
+Related Issues: [#459](https://github.com/Zrips/Jobs/issues/459), [#348](https://github.com/Zrips/Jobs/issues/348), [#296](https://github.com/Zrips/Jobs/issues/296), [#282](https://github.com/Zrips/Jobs/issues/282), [#288](https://github.com/Zrips/Jobs/issues/288)
+
+**What to do?**
+
+1. First, make sure you use the **full name of the materials**, **not** the ID.
+2. The following is not feasible, that when Minecraft release new materials/entities etc. in a new version, unfortunately it does not have an official **Internal ID** released. This is because we use a custom enum system to support fallback versions and we need official Internal ID to work that item.
+3. Try to remove the Translatable_Words file (with your language) and let it re-generate.
+
+_More later_
