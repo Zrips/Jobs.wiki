@@ -15,7 +15,7 @@ Language | Author | Updated
 [es](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_es.yml) | | C4BR3R4
 [et](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_et.yml) | [Prunt](https://github.com/Prunt) | [Madis0](https://github.com/Madis0)
 [fr](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_fr.yml) | | [Taehyuun](https://github.com/Taehyuun)
-[hu](https://github.com/Zrips/Jobs/commits/master/src/main/resources/locale/messages_hu.yml) | [montlikadani](https://github.com/montlikadani) | [montlikadani](https://github.com/montlikadani)
+[hu](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_hu.yml) | [montlikadani](https://github.com/montlikadani) | [montlikadani](https://github.com/montlikadani)
 [ja](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_ja.yml) | [peccator085](https://github.com/peccator085) | [peccator085](https://github.com/peccator085)
 [lt](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_lt.yml) | |
 [ne](https://github.com/Zrips/Jobs/blob/master/src/main/resources/locale/messages_ne.yml) | [sandor111](https://github.com/sandor111) |
