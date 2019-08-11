@@ -87,7 +87,9 @@ The event is called when calculating the payment.
 ```java
 @EventHandler
 public void onJobsPrePayment(JobsPrePaymentEvent e) {
-    e.getPlayer().sendMessage("You got " + e.getPoints() + " points in " + e.getJob().getName() + " job!");
+    e.getPlayer().sendMessage("Payment event is cancelled in " + e.getJob().getName() + " job!");
+    e.getPlayer().sendMessage("You not get any income for doing actions.");
+    e.setCancelled(true);
 }
 ```
 ### JobsScheduleStartEvent
