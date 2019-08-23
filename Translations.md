@@ -1,4 +1,7 @@
-If you want to translate or help with translation, you know very easily. Create or edit a file and open a [PR (Pull Request)](https://github.com/Zrips/Jobs/pulls) to check and accept it.
+**If you want to translate or help with translation, you know very easily. Use the [Crowdin](https://crowdin.com/project/jobsreborn) page.**
+
+### ---- Deprecated ----
+Create or edit a file and open a [PR (Pull Request)](https://github.com/Zrips/Jobs/pulls) to check and accept it.
 
 Current translations: https://github.com/Zrips/Jobs/tree/master/src/main/resources/locale
 
