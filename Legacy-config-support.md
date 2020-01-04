@@ -18,6 +18,9 @@ We've created this because we get a lot of feedback that is easy to fix, only th
 - For legacy items find: https://github.com/Zrips/Jobs/wiki/Legacy-items
 
 ### What should I do when repeat the names of materials/entities and other elements in the GUI or chat?
+
+**This has already been fixed in the latest versions.**
+
 Related Issues: [#459](https://github.com/Zrips/Jobs/issues/459), [#348](https://github.com/Zrips/Jobs/issues/348), [#296](https://github.com/Zrips/Jobs/issues/296), [#282](https://github.com/Zrips/Jobs/issues/282), [#288](https://github.com/Zrips/Jobs/issues/288)
 
 **What to do?**
