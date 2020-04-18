@@ -30,6 +30,8 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_job_(jname/number)%** - Returns the player job
 
+**%jobsr_user_jobs%** - Returns a random job, if have more jobs than 1
+
 **%jobsr_user_canjoin_(jname/number)%** - Returns true/false if player can join that job. This includes check of total jobs player is currently in and will result in false if he has max allowed jobs already.
 
 **%jobsr_user_jlevel_(jname/number)%** - Returns Job level player has for particular job. Keep in mind that (number) represents number from players current jobs not from all jobs, so number 1 can result into Hunter even tho first job in config file is Miner.
