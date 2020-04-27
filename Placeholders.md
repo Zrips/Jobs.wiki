@@ -14,6 +14,12 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_doneq%** - Displays amount of quests user finished
 
+**%jobsr_user_dailyquests_pending%** - Returns the pending quests amount.
+
+**%jobsr_user_dailyquests_completed%** - Returns the completed quests.
+
+**%jobsr_user_dailyquests_total%** - Displays the user total amount of quests.
+
 **%jobsr_user_seen%** - Displays time from last time user have been seen
 
 **%jobsr_user_totallevels%** - Returns total amount of levels user has. This adds all jobs levels player currently is in
