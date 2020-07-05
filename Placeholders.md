@@ -50,6 +50,8 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_points%** - Returns current points amount
 
+**%jobsr_user_points_fixed%** - Returns current points amount in fixed value
+
 **%jobsr_user_total_points%** - Returns total points amount
 
 **%jobsr_user_archived_jobs%** - Displays users archived jobs amount
