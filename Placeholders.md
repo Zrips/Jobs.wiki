@@ -48,6 +48,8 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_jmaxlvl_(jname/number)%** - Returns maxlvl for job
 
+**%jobsr_user_jtoplvl_[jname/number]_[number]%** - Returns the user top level of a job
+
 **%jobsr_user_points%** - Returns current points amount
 
 **%jobsr_user_points_fixed%** - Returns current points amount in fixed value
