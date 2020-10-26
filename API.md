@@ -120,26 +120,26 @@ public void onJobsScheduleStop(JobsScheduleStopEvent ev) {
 ## Player information
 
 To get players job information:
-```
+```java
 JobsPlayer jobsPlayer = Jobs.getPlayerManager().getJobsPlayer(player);
 ```
 Then you can get things such as their log, left times, quests, total levels and more
 
 To get players job list use:
-```
-List jobs = Jobs.getPlayerManager().getJobsPlayer(player).getJobProgression();
-for (JobProgression OneJob : jobs) {
+```java
+List<JobProgression> jobs = Jobs.getPlayerManager().getJobsPlayer(player).getJobProgression();
+for (JobProgression prog : jobs) {
   // Do your stuff here
 }
 ```
 Or this if player is offline:
-```
-List jobs = Jobs.getPlayerManager().getJobsPlayerOffline(player).getJobProgression();
-for (JobProgression OneJob : jobs) {
+```java
+List<JobProgression> jobs = Jobs.getPlayerManager().getJobsPlayerOffline(player).getJobProgression();
+for (JobProgression prog : jobs) {
   // Do your stuff here
 }
 ```
 To get job list:
-```
+```java
 Jobs.getJobs();
 ```
