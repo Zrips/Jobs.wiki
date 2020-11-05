@@ -20,6 +20,8 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_dailyquests_total%** - Displays the user total amount of quests.
 
+**%jobsr_user_quests%** - Returns the user current available quests from jobs separated with comma `,`.
+
 **%jobsr_user_seen%** - Displays time from last time user have been seen
 
 **%jobsr_user_totallevels%** - Returns total amount of levels user has. This adds all jobs levels player currently is in
