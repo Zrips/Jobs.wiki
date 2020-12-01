@@ -81,7 +81,7 @@ public void onJobsPayment(JobsPaymentEvent event) {
 }
 ```
 ### JobsPrePaymentEvent
-The event is called when calculating the payment.
+Event fired, before the payment calculation process should beginning.
 
 **Example**
 ```java
