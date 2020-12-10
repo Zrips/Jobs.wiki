@@ -13,6 +13,8 @@ Commands permissions can be found in [this](https://github.com/Zrips/Jobs/blob/m
 - `jobs.all.vipmaxlevel.[number]` - Allows to specify vip max level for all jobs
 - `jobs.tax.bypass` - Bypass permission for taxes
 - `jobs.command.leave.[jobName]` - Per job based leave permission
+- `jobs.maxblastfurnaces.[number]` - Maximum allowed blast furnaces
+- `jobs.maxsmokers.[number]` - Maximum allowed smokers
 
 ### v4.16.4
 - `jobs.maxquest.[jobName].[number]` - Ability to specify maximum quest for the players once a day
