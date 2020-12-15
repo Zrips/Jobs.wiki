@@ -60,6 +60,10 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_archived_jobs%** - Displays users archived jobs amount
 
+**%jobsr_user_archived_jobs_level_(jname/number)%** - Displays users archived jobs level
+
+**%jobsr_user_archived_jobs_exp_(jname/number)%** - Displays users archived jobs experience
+
 **%jobsr_user_title_(jname/number)%** - Returns the user title from job
 
 **%jobsr_maxjobs%** - Returns max jobs player can join. If player object is not accessible then max jobs count will be returned as defined in config file. 
