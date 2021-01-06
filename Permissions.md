@@ -16,6 +16,6 @@ Commands permissions can be found in [this](https://github.com/Zrips/Jobs/blob/m
 - `jobs.maxblastfurnaces.[number]` - Maximum allowed blast furnaces
 - `jobs.maxsmokers.[number]` - Maximum allowed smokers
 
-### v4.16.4
+### From v4.17.0
 - `jobs.maxquest.[jobName].[number]` - Ability to specify maximum quest for the players once a day
 - `jobs.maxquest.all.[number]` - Specifying max quest for all jobs
