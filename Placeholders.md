@@ -40,13 +40,26 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_joinedjobcount%** - Displays amount of jobs player is currently in
 
+**%jobsr_user_jobs%** - Returns a random job, if have more jobs than 1
+
+**%jobsr_user_points%** - Returns current points amount
+
+**%jobsr_user_points_fixed%** - Returns current points amount in fixed value
+
+**%jobsr_user_total_points%** - Returns total points amount
+
+**%jobsr_user_archived_jobs%** - Displays users archived jobs amount
+
+**%jobsr_maxjobs%** - Returns max jobs player can join. If player object is not accessible then max jobs count will be returned as defined in config file.
+
+**%jobsr_total_workers%** - Returns total workers from all jobs.
+
+## Complexed placeholders
 **%jobsr_user_boost_(jname/number)_(money/exp/points)%** - Returns bonus amount from particular job and particular type. In example %jobsr_user_boost_miner_money% will return money bonus amount for miner job for that player
 
 **%jobsr_user_isin_(jname/number)%** - Returns true/false is player is in particular job
 
 **%jobsr_user_job_(jname/number)%** - Returns the player job
-
-**%jobsr_user_jobs%** - Returns a random job, if have more jobs than 1
 
 **%jobsr_user_canjoin_(jname/number)%** - Returns true/false if player can join that job. This includes check of total jobs player is currently in and will result in false if he has max allowed jobs already.
 
@@ -60,29 +73,17 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_jtoplvl_[jname/number]_[number]%** - Returns the user top level of a job
 
-**%jobsr_user_points%** - Returns current points amount
-
-**%jobsr_user_points_fixed%** - Returns current points amount in fixed value
-
-**%jobsr_user_total_points%** - Returns total points amount
-
-**%jobsr_user_archived_jobs%** - Displays users archived jobs amount
-
 **%jobsr_user_archived_jobs_level_(jname/number)%** - Displays users archived jobs level
 
 **%jobsr_user_archived_jobs_exp_(jname/number)%** - Displays users archived jobs experience
 
 **%jobsr_user_title_(jname/number)%** - Returns the user title from job
 
-**%jobsr_maxjobs%** - Returns max jobs player can join. If player object is not accessible then max jobs count will be returned as defined in config file. 
-
 **%jobsr_limit_(money/exp/points)%** - Returns players limit for particular economy type
 
 **%jobsr_plimit_(money/exp/points)%** - Returns players payment limit for particular economy type
 
 **%jobsr_plimit_tleft_(money/exp/points)%** -Returns players payment limit left time until reset.
-
-**%jobsr_total_workers%** - Returns total workers from all jobs.
 
 **%jobsr_totalplayers_(jname/number)%** - Returns total workers from particular job
 
