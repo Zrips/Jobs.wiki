@@ -6,11 +6,19 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_bstandcount%** - Displays users brewing stand count
 
-**%jobsr_user_maxbstandcount%** - Displays users max amount of brewing stands he can have
+**%jobsr_user_maxbstandcount%** - Displays users max amount of brewing stands
 
 **%jobsr_user_furncount%** - Displays users furnaces count
 
-**%jobsr_user_maxfurncount%** - Displays users max amount of furnaces he can have
+**%jobsr_user_maxfurncount%** - Displays users max amount of furnaces
+
+**%jobsr_user_smokercount%** - Returns the current smoker count
+
+**%jobsr_user_maxsmokercount%** - Returns users max amount of smoker
+
+**%jobsr_user_blastcount%** - Displays the current blast furnace count
+
+**%jobsr_user_maxblastcount%** - Displays users max amount of blast furnace
 
 **%jobsr_user_doneq%** - Displays amount of quests user finished
 
