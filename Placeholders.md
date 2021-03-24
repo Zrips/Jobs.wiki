@@ -40,7 +40,7 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_joinedjobcount%** - Displays amount of jobs player is currently in
 
-**%jobsr_user_jobs%** - Returns a random job, if have more jobs than 1
+**%jobsr_user_jobs%** - Returns all jobs the player have separated with comma "job1, job2 .."
 
 **%jobsr_user_points%** - Returns current points amount
 
