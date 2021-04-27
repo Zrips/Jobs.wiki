@@ -6,8 +6,8 @@ You may also disable jobs in specific worlds with `jobs.world.worldname`: false,
 ### Newly added/changed permissions
 - `jobs.tax.money.[number]` - Used to set tax permission for money
 - `jobs.tax.points.[number]` - Used to set tax permission for points
-- `jobs.petpay.[number]` - Paying for mypet when a pet doing something. This permission can be denied, and allows minus values.
-- Boost permissions can now accepts minus values and sum ups if have multiple boosts
+- `jobs.petpay.[number]` - Paying for mypet when a pet doing something. This permission can be denied, and allows negative values.
+- Boost permissions can now accepts negative values and it sums if have multiple boosts
 - `jobs.all.vipmaxlevel.[number]` - Allows to specify vip max level for all jobs
 - `jobs.tax.bypass` - Bypass permission for taxes
 - `jobs.command.leave.[jobName]` - Per job based leave permission
