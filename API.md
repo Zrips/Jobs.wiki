@@ -17,7 +17,7 @@ The event is called when selected an area with the specified item.
 ```java
 @EventHandler
 public void onJobsAreaSelection(JobsAreaSelectionEvent event) {
-    event.getPlayer().sendMessage("You have successfully selected the area in high and low location: " + event.getArea().getHighLoc() + " " + event.getArea().getLowLoc());
+    event.getPlayer().sendMessage("You have selected the area in high and low location: " + event.getArea().getHighLoc() + " " + event.getArea().getLowLoc());
 }
 ```
 ### JobsChunkChangeEvent
@@ -47,7 +47,7 @@ The event is called when a player join to a specified job.
 ```java
 @EventHandler
 public void onJobsJoin(JobsJoinEvent event) {
-    event.getPlayer().getPlayer().sendMessage("You have successfully joined to " + event.getJob().getName() + " job!");
+    event.getPlayer().getPlayer().sendMessage("You have joined to " + event.getJob().getName() + " job!");
 }
 ```
 ### JobsLeaveEvent
@@ -57,7 +57,7 @@ The event is called when a player left from a specified job.
 ```java
 @EventHandler
 public void onJobsLeave(JobsLeaveEvent event) {
-    event.getPlayer().getPlayer().sendMessage("You have successfully left from " + event.getJob().getName() + " job!");
+    event.getPlayer().getPlayer().sendMessage("You have left from " + event.getJob().getName() + " job!");
 }
 ```
 ### JobsLevelUpEvent
@@ -67,7 +67,7 @@ The event is called when a player leveled up in that job.
 ```java
 @EventHandler
 public void onJobsLevelUp(JobsLevelUpEvent event) {
-    event.getPlayer().getPlayer().sendMessage("You have successfully leveled up in " + event.getJobName() + " job!");
+    event.getPlayer().getPlayer().sendMessage("You have leveled up in " + event.getJob().getName() + " job!");
 }
 ```
 ### JobsPaymentEvent
@@ -77,7 +77,7 @@ The event is called when calculating the payment.
 ```java
 @EventHandler
 public void onJobsPayment(JobsPaymentEvent event) {
-    event.getPlayer().sendMessage("You got " + event.getAmount() + " money!");
+    event.getPlayer().sendMessage("You got " + event.get(CurrencyType.MONEY) + " money!");
 }
 ```
 ### JobsPrePaymentEvent
