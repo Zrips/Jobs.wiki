@@ -42,39 +42,4 @@ Name | Explanation
 `jobs.maxfurnaces.amount` | Defines max amount of funaces player can have
 
 ### Available permissions for commands
-Name | Explanation
------------- | -------------
-`jobs.command.*` | Grants player access to all commands
-`jobs.command.browse` | Grants access to the browse command
-`jobs.command.top` | Grants access to the top command
-`jobs.command.stats` | Grants access to the stats command
-`jobs.command.archive` | Grants access to the archive command
-`jobs.command.admin.archive` | Grants access to the archive command on other players
-`jobs.command.admin.stats` | Grants access to the stats command on other players
-`jobs.command.join` | Grants access to the join command
-`jobs.command.leave` | Grants access to the leave command
-`jobs.command.leaveall` | Grants access to the leaveall command
-`jobs.command.info` | Grants access to the info command
-`jobs.command.playerinfo` | Grants access to the playerinfo command
-`jobs.command.editjobs` | Grants access to the editjobs command
-`jobs.command.fire` | Grants access to the fire command
-`jobs.command.fireall` | Grants access to the fireall command
-`jobs.command.employ` | Grants access to the employ command
-`jobs.command.promote` | Grants access to the promote command
-`jobs.command.demote` | Grants access to the demote command
-`jobs.command.grantxp` | Grants access to the grantxp command
-`jobs.command.removexp` | Grants access to the removexp command
-`jobs.command.transfer` | Grants access to the transfer command
-`jobs.command.reload` | Grants access to the reload command
-`jobs.command.give` | Grants access to the give command
-`jobs.command.boost` | Grants access to the boost command
-`jobs.command.help` | Grants access to the help command
-`jobs.command.toggle` | Grants access to the toggle command
-`jobs.command.signupdate` | Grants access to the signupdate
-`jobs.command.limit` | Grants access to the limit command
-`jobs.command.admin.points` | Give access to check players points
-`jobs.area.select` | Allows to use selection tool
-`jobs.area.add` | Allows to add new restricted area
-`jobs.area.remove` | Allows to remove old restricted area
-`jobs.command.admin.quests` | Allows to check quest progression for another player
-`jobs.command.admin.clearownership` | Allows to clear ownership for another player
+https://github.com/Zrips/Jobs/wiki/Commands
