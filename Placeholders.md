@@ -67,6 +67,8 @@ In addition to pre built placeholdrapi placeholders for Jobs plugin, now its hav
 
 **%jobsr_user_jexp_(jname/number)%** - Returns current exp amount from current jobs level
 
+**%jobsr_user_jexp_rounded_(jname/number)%** - Returns the player's current rounded experience amount from job
+
 **%jobsr_user_jmaxexp_(jname/number)%** - Returns max exp needed for current jobs level
 
 **%jobsr_user_jmaxlvl_(jname/number)%** - Returns maxlvl for job
