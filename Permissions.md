@@ -18,6 +18,9 @@ You may also disable jobs in specific worlds with `jobs.world.worldname`: false,
 - `jobs.maxquest.[jobName].[number]` - Ability to specify maximum quest for the players once a day
 - `jobs.maxquest.all.[number]` - Specifying max quest for all jobs
 
+### From v4.17.3
+- `jobs.maxownership.[number]` - Allows for specific players to have max amount of owner ship globally (all known types, furnace/brewing stand).
+
 ### Miscellaneous/Basic permissions
 Name | Explanation
 ------------ | -------------
