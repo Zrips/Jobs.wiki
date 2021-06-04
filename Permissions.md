@@ -20,6 +20,7 @@ You may also disable jobs in specific worlds with `jobs.world.worldname`: false,
 
 ### From v4.17.3
 - `jobs.maxownership.[number]` - Allows for specific players to have max amount of owner ship globally (all known types, furnace/brewing stand).
+- `jobs.maxfurnaceownership.[number]` - Allows for specific players to have max amount of furnace owner ship (all furnace types including blast furnace, furnace, smoker)
 
 ### Miscellaneous/Basic permissions
 Name | Explanation
