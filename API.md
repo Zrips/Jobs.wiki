@@ -126,9 +126,14 @@ Then you can get things such as their log, left times, quests, total levels and 
 
 To get player's job progression list (unmodifiable) use:
 ```java
-List<JobProgression> jobs = Jobs.getPlayerManager().getJobsPlayer(player).getJobProgression();
-for (JobProgression prog : jobs) {
-  // Do your stuff here
+JobsPlayer jobsPlayer = Jobs.getPlayerManager().getJobsPlayer(player);
+
+if (jobsPlayer != null) {
+    List<JobProgression> jobs = jobsPlayer.getJobProgression();
+
+    for (JobProgression prog : jobs) {
+      // Do your stuff here
+    }
 }
 ```
 To get an unmodifiable jobs list:
