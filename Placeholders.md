@@ -2,6 +2,8 @@ For this you will need **PlaceholderAPI** plugin which can be found at https://w
 
 In addition to pre built placeholdrapi placeholders for Jobs plugin, now its have its own placeholders. Keep in mind that you can always check all possible placeholders ingame with **/jobs placeholders** command or even check what it would return with **/jobs placeholder parse %jobsr_user_id%** command.
 
+To target a player for Jobs use: [player]
+
 **%jobsr_user_id%** - Will display players id as its been used in database.
 
 **%jobsr_user_bstandcount%** - Displays users brewing stand count
