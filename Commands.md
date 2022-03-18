@@ -37,7 +37,7 @@ Name | Explanation
 ------------ | -------------
 /jobs expboost `jobName` `2.5` | Adds 2.5 amount of experience boost to the specified job.
 /jobs pointboost `jobName` `1hour5m30second` `2.5` | Adds 2.5 amount of point boost to the specified job with the specified time.
-/jobs moneyboost all `5` `10m` | Sets the Global money bonus to 500% for all the available jobs for 5 minutes.
+/jobs moneyboost all `5` `10m` | Sets the Global money bonus to 500% for all the available jobs for 10 minutes.
 /jobs expboost reset `jobName` | Resets the experience boost for the specified job.
 /jobs pointboost reset all | Resets the point boost for all jobs.
 
