@@ -1,3 +1,5 @@
+This page is slightly outdated, you can find the most recent version here: <https://www.zrips.net/jobs/placeholders/>
+
 For this you will need **PlaceholderAPI** plugin which can be found at https://www.spigotmc.org/resources/6245/
 
 In addition to pre built placeholdrapi placeholders for Jobs plugin, now its have its own placeholders. Keep in mind that you can always check all possible placeholders ingame with **/jobs placeholders** command or even check what it would return with **/jobs placeholder parse %jobsr_user_id%** command.
